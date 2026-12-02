@@ -181,6 +181,7 @@ int main()
 ```
 
 ## OUTPUT:
+<img width="1157" height="342" alt="image" src="https://github.com/user-attachments/assets/56baee96-2cb3-4d61-bb8d-16d73f0ca49a" />
 
 ## RESULT:
-Thus the program has been executed by using CUDA to transpose a matrix. It is observed that there are variations shared memory and global memory implementation. The elapsed times are recorded as _______________.
+Thus the program has been executed by using CUDA to transpose a matrix. It is observed that there are variations shared memory and global memory implementation. The elapsed times are recorded as 0.107360 ms and 0.030688 ms respectively.
